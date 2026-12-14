@@ -1,5 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>スコットランド・ニュース - Japanese Edition of Scottish News</title><link>https://lhr385.github.io/podcast/scotnews/index.html</link><language>ja</language><copyright>© 2025 KM</copyright><itunes:author>KM</itunes:author><itunes:summary>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。</itunes:summary><description>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。</description><itunes:explicit>no</itunes:explicit><podcast:locked>no</podcast:locked><podcast:guid>65d51d64-bde6-46fd-abb4-f8aa5bbd1ced</podcast:guid><atom:link href="https://lhr385.github.io/podcast/scotnews/rss.xml" rel="self" type="application/rss+xml" /><itunes:owner><itunes:name>KM</itunes:name><itunes:email>385.london+scotnews@gmail.com</itunes:email></itunes:owner><itunes:category text="News"><itunes:category text="Daily News" /></itunes:category><itunes:image href="https://lhr385.github.io/podcast/scotnews/artwork.jpg" /><image><url>https://lhr385.github.io/podcast/scotnews/artwork.jpg</url></image><item><title>20261211 - スコットランドの病院で起きた防げた死亡事故をめぐり外部調査の実施が決まりました。</title><link>https://lhr385.github.io/podcast/scotnews/episode/scotnews_20261211.html</link><guid isPermaLink="false">scotnews_20261211</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate><itunes:author>KM</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。</itunes:summary><description>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>スコットランド・ニュース - Japanese Edition of Scottish News</title><link>https://lhr385.github.io/podcast/scotnews/index.html</link><language>ja</language><copyright>© 2025 KM</copyright><itunes:author>KM</itunes:author><itunes:summary>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。</itunes:summary><description>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。</description><itunes:explicit>no</itunes:explicit><podcast:locked>no</podcast:locked><podcast:guid>65d51d64-bde6-46fd-abb4-f8aa5bbd1ced</podcast:guid><atom:link href="https://lhr385.github.io/podcast/scotnews/rss.xml" rel="self" type="application/rss+xml" /><itunes:owner><itunes:name>KM</itunes:name><itunes:email>385.london+scotnews@gmail.com</itunes:email></itunes:owner><itunes:category text="News"><itunes:category text="Daily News" /></itunes:category><itunes:image href="https://lhr385.github.io/podcast/scotnews/artwork.jpg" /><image><url>https://lhr385.github.io/podcast/scotnews/artwork.jpg</url></image><item><title>20261214 - 石油大手BPが北海の油田権益を売却へ</title><link>https://lhr385.github.io/podcast/scotnews/episode/scotnews_20261214.html</link><guid isPermaLink="false">scotnews_20261214</guid><pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate><itunes:author>KM</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。</itunes:summary><description>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。
+
+1. 石油大手BPが北海の油田権益を売却へ⚡⚡
+Oil giant BP sells North Sea business to UK firm in huge £2.7 billion deal
+https://www.thenational.scot/news/26814709.oil-giant-bp-sells-scottish-business-huge-3-6-billion-deal/?ref=rss
+
+2. イギリスの石油大手BPが北海の全資産を売却し撤退へ⚡
+BP agrees $3.6bn deal to exit North Sea after 60 years
+https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss
+
+3. インド政府が差し押さえていたスコッチウイスキーの解放を命じました。⚡
+India releases nearly one million litres of seized Scotch whisky
+https://www.thenational.scot/news/26814197.india-releases-nearly-one-million-litres-seized-whisky/?ref=rss
+
+4. スコットランドで列車が障害物に接触し運行に乱れが出ています。
+Travel disruption expected after train strikes object on track between Gleneagles and Perth
+https://news.stv.tv/north/travel-disruption-expected-after-train-strikes-object-on-track-between-gleneagles-and-perth
+
+5. スコットランドにおける人工知能データセンターの計画数をめぐり政府と環境団体が対立しています。
+AI data centre campaigners hit back at SNP minister's 'misinformation' comment
+https://www.thenational.scot/news/26814752.data-centre-campaigners-slam-snp-minister-misinformation-comment/?ref=rss
+
+6. イギリス政府がロシアのサイバー攻撃に関与したスパイ機関に制裁を科しました。
+UK sanctions Russian spies over cyber attack on energy sector
+https://news.stv.tv/world/uk-sanctions-russian-spies-over-cyber-attack-on-energy-sector
+
+</description><enclosure url="https://d1lize5iazh5ig.cloudfront.net/scotnews_20261214.mp3" length="7916588" type="audio/mpeg" /><itunes:duration>8:14</itunes:duration><podcast:transcript url="https://lhr385.github.io/podcast/scotnews/episode/scotnews_20261214.txt" type="text/plain" language="ja" /></item><item><title>20261211 - スコットランドの病院で起きた防げた死亡事故をめぐり外部調査の実施が決まりました。</title><link>https://lhr385.github.io/podcast/scotnews/episode/scotnews_20261211.html</link><guid isPermaLink="false">scotnews_20261211</guid><pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate><itunes:author>KM</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。</itunes:summary><description>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。
 
 1. スコットランドの病院で起きた防げた死亡事故をめぐり外部調査の実施が決まりました。⚡⚡
 Wes Streeting calls for special committee to investigate NHS Grampian deaths
@@ -155,30 +181,4 @@ https://news.stv.tv/east-central/two-men-charged-after-300000-of-cocaine-found-d
 Andy Burnham now looking at a new BBC tax on ALL households
 https://www.thenational.scot/news/26787901.andy-burnham-reconsiders-bbc-netflix-tax-plans-huge-backlash/?ref=rss
 
-</description><enclosure url="https://d1lize5iazh5ig.cloudfront.net/scotnews_20261203.mp3" length="8004797" type="audio/mpeg" /><itunes:duration>8:20</itunes:duration><podcast:transcript url="https://lhr385.github.io/podcast/scotnews/episode/scotnews_20261203.txt" type="text/plain" language="ja" /></item><item><title>20261202 - スコットランド前首相が病院の医療事故の報告を受けてショックを受けていたことがわかりました</title><link>https://lhr385.github.io/podcast/scotnews/episode/scotnews_20261202.html</link><guid isPermaLink="false">scotnews_20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate><itunes:author>KM</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。</itunes:summary><description>スコットランドの現地ニュースを日本語に翻訳して平日朝に配信。独自のニュース解説もつけています。
-
-1. スコットランド前首相が病院の医療事故の報告を受けてショックを受けていたことがわかりました⚡
-Humza Yousaf facing fresh questions over NHS Grampian deaths report
-https://www.thenational.scot/news/26783178.humza-yousaf-fresh-scrutiny-nhs-grampian-deaths-report/?ref=rss
-
-2. アンディバーナム氏はローズバンク油田の開発決定を二千二十七年に延期します。
-Rosebank oil field decision to be made next year after backlash from Labour MPs
-https://www.thenational.scot/news/26783396.rosebank-oil-field-decision-made-next-year-mp-backlash/?ref=rss
-
-3. スコットランド政府が医療体制の大規模な再編計画を発表しました。
-Scottish Government confirm plans to slash NHS health boards by April 2028
-https://news.stv.tv/scotland/scottish-government-confirm-plans-to-slash-nhs-health-boards-by-april-2028
-
-4. 人工知能を使った性的な画像による被害が深刻です。
-Holyrood told of ‘huge scale’ of AI-generated explicit images
-https://news.stv.tv/politics/holyrood-told-of-huge-scale-of-ai-generated-explicit-images
-
-5. イギリス議会で教育改革を巡り激しい論争が展開されました。
-Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live
-https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates
-
-6. スコットランドのイーストエアーシャーで三十七歳の男性が行方不明となり警察が情報を呼びかけています。
-Man, 37, last seen two days ago reported missing in Kilmarnock
-https://news.stv.tv/west-central/man-37-last-seen-two-days-ago-reported-missing-in-kilmarnock
-
-</description><enclosure url="https://d1lize5iazh5ig.cloudfront.net/scotnews_20261202.mp3" length="6953212" type="audio/mpeg" /><itunes:duration>7:14</itunes:duration><podcast:transcript url="https://lhr385.github.io/podcast/scotnews/episode/scotnews_20261202.txt" type="text/plain" language="ja" /></item></channel></rss>
+</description><enclosure url="https://d1lize5iazh5ig.cloudfront.net/scotnews_20261203.mp3" length="8004797" type="audio/mpeg" /><itunes:duration>8:20</itunes:duration><podcast:transcript url="https://lhr385.github.io/podcast/scotnews/episode/scotnews_20261203.txt" type="text/plain" language="ja" /></item></channel></rss>
